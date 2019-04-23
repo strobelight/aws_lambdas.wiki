@@ -136,6 +136,8 @@ When you refresh, you should see VPCname set to the same value as Name, and the 
 
 The function also tags on new VPC's and ensures the Name has no spaces.
 
+It is possible to test prior to uploading via your computer. Ensure you have python 2.7, boto3, and aws cli. If you can run `aws configure list` and see credentials and a region you should be good to go. Update the python file with a valid VPC in the `mySampleEvent` function, you may also have to correct the region information to match. Look over other values in the `tags` dict for what you'd like changed.
+
 ---
 ## Logs
 The logs may be found in CloudWatch -> Logs -> /aws/lambda/tagVPC.  Once there, choose the top one since that's the most recent. Click the **Text** bubble, for easy scrolling.
